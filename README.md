@@ -1,2 +1,2 @@
-# Happy-Bird
-This is just a fun game
+I created this game purely for fun. I have no intention of commercializing it or selling it for profit. If you come across anyone attempting to sell this game or use it for commercial purposes, please be aware that it is a fake.
+The concept for this game was inspired by Flappy Bird; however, I have no desire to criticize or disparage the original, interfere with its revenue, cause any confusion, or infringe upon any copyrights.
